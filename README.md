@@ -7,4 +7,6 @@ Chcete si ověřit, že vaše peněženka pro **Monero** <small><em>(suverénní
 
 <img src="./assets/monero.png" alt="Monero – soukromá platba">
 
+`83S64RKSX2rTsN7o4F87nBg36mNfz9cQthBFRBnYco5GFi4Z9EjyN3wVtTgjWtqG5y1DeVfGocj4HdDQynEXTWHiNaG4DdF`
+
 </details>
